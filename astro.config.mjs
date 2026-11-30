@@ -16,7 +16,7 @@ import { remarkDetectMath } from "./src/plugins/remark-detect-math.mjs";
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://aruma.mysqil.com",
+	site: "https://neri.heronesukun.top",
 	output: "static",
 	integrations: [mdx(), sitemap(), svelte()],
 
